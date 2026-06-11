@@ -1,4 +1,4 @@
-﻿<p align="center"><img src="docs/logo.png" width="220" alt="Ouroboros logo"/></p>
+﻿<p align="center"><img src="docs/logo_banner.png" width="100%" alt="Ouroboros logo"/></p>
 
 # Ouroboros - Vision Mamba MNIST Accelerator on Zynq-7020
 
