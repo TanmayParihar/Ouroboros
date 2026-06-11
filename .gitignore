@@ -1,0 +1,66 @@
+﻿# Vivado generated artefacts
+vivado_proj/*.jou
+vivado_proj/*.log
+vivado_proj/*.backup.*
+vivado_proj/ouroboros.runs/
+vivado_proj/ouroboros.gen/
+vivado_proj/ouroboros.ip_user_files/
+vivado_proj/ouroboros.hw/
+vivado_proj/ouroboros.sim/
+vivado_proj/ouroboros.cache/
+vivado_proj/NA/
+vivado_proj/dfx_runtime.txt
+
+# Root-level Vivado leftovers
+*.jou
+*.log
+*.backup.jou
+*.backup.log
+xsim.dir/
+xelab.pb
+xvlog.pb
+ssm_sim.wdb
+2025.1/
+tclapp/
+.Xil/
+dfx_runtime.txt
+
+# Vitis workspace
+vitis_app/vitis_ws/
+vitis_app/_ide/
+_ide/
+
+# Build outputs
+*.bit
+*.elf
+*.xsa
+*.ltx
+deploy/BOOT.bin
+deploy/config.bin
+deploy/boot.bif
+model/sd_export/
+
+# Python
+__pycache__/
+*.py[cod]
+model/checkpoints/
+model/checkpoints_hw/
+model/data/
+*.npz
+*.npy
+
+# Formal verification results (re-run via sby)
+formal/*/PASS
+formal/*/engine_0/
+formal/*/model/
+formal/*/status
+formal/*/status.sqlite*
+formal/*/logfile.txt
+formal/*/config.sby
+formal/*/*.xml
+
+# Misc
+.vscode/
+*.pdf
+RTL.zip
+hellotesting/
