@@ -1,0 +1,15 @@
+# Ouroboros — Python dependencies
+# Install with: pip install -r requirements.txt
+#
+# Core ML / training (train.py, quantize_export.py, host_app.py --verify)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Numerical utilities (quantize_export.py)
+numpy>=1.24.0
+
+# Image handling (host_app.py --image)
+Pillow>=9.5.0
+
+# UART communication (host_app.py)
+pyserial>=3.5

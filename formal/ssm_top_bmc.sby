@@ -1,0 +1,36 @@
+[options]
+mode bmc
+<<<<<<< HEAD
+depth 276
+
+[engines]
+smtbmc boolector
+=======
+depth 100
+
+[engines]
+smtbmc z3
+>>>>>>> ee8b039 (SW+HW)
+
+[script]
+read -formal -sv fixed_point_pkg.sv formal_lut_pkg.sv formal_ref_pkg.sv bram_sdp.sv bram_tdp.sv sync_fifo.sv softplus_lut.sv exp_lut.sv fp_mult_sat.sv discretize_unit.sv recurrence_unit.sv output_unit.sv ssm_datapath.sv ssm_control.sv ssm_top.sv ssm_top_formal.sv
+clk2fflogic
+prep -top ssm_top_formal
+
+[files]
+fixed_point_pkg.sv
+formal/formal_lut_pkg.sv
+formal/formal_ref_pkg.sv
+bram_sdp.sv
+bram_tdp.sv
+sync_fifo.sv
+softplus_lut.sv
+exp_lut.sv
+fp_mult_sat.sv
+discretize_unit.sv
+recurrence_unit.sv
+output_unit.sv
+ssm_datapath.sv
+ssm_control.sv
+ssm_top.sv
+formal/ssm_top_formal.sv

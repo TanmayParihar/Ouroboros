@@ -1,0 +1,18 @@
+[options]
+mode bmc
+depth 12
+
+[engines]
+smtbmc --unroll z3
+
+[script]
+read -formal -sv fixed_point_pkg.sv softplus_lut.sv exp_lut.sv fp_mult_sat.sv discretize_unit.sv discretize_unit_formal.sv
+prep -top discretize_unit_formal
+
+[files]
+fixed_point_pkg.sv
+softplus_lut.sv
+exp_lut.sv
+fp_mult_sat.sv
+discretize_unit.sv
+formal/discretize_unit_formal.sv

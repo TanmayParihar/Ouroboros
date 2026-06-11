@@ -1,0 +1,23 @@
+[options]
+mode bmc
+<<<<<<< HEAD
+depth 300
+
+[engines]
+smtbmc boolector
+=======
+depth 50
+
+[engines]
+smtbmc z3
+>>>>>>> ee8b039 (SW+HW)
+
+[script]
+read -formal -sv fixed_point_pkg.sv ssm_control.sv ssm_control_formal.sv
+clk2fflogic
+prep -top ssm_control_formal
+
+[files]
+fixed_point_pkg.sv
+ssm_control.sv
+formal/ssm_control_formal.sv

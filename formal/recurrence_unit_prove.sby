@@ -1,0 +1,21 @@
+[options]
+mode bmc
+depth 180
+
+[engines]
+<<<<<<< HEAD
+smtbmc boolector
+=======
+smtbmc z3
+>>>>>>> ee8b039 (SW+HW)
+
+[script]
+read -formal -sv fixed_point_pkg.sv fp_mult_sat.sv recurrence_unit.sv recurrence_unit_formal.sv
+clk2fflogic
+prep -top recurrence_unit_formal
+
+[files]
+fixed_point_pkg.sv
+fp_mult_sat.sv
+recurrence_unit.sv
+formal/recurrence_unit_formal.sv
