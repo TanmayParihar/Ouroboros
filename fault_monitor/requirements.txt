@@ -1,0 +1,9 @@
+numpy
+scipy
+soundfile
+sounddevice
+pyserial
+PySide6
+torch
+pytest
+PyYAML

@@ -1,0 +1,11 @@
+data/
+__pycache__/
+*.pyc
+runs/
+checkpoints/
+firmware/build/
+firmware/vitis_ws/
+rtl/sim_out/
+rtl/merge.log
+rtl/merged.ok
+results/session_*.npz

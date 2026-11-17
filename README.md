@@ -1,4 +1,4 @@
-﻿<p align="center"><img src="docs/logo_banner.png" width="100%" alt="Ouroboros logo"/></p>
+<p align="center"><img src="docs/logo_banner.png" width="100%" alt="Ouroboros logo"/></p>
 
 # Ouroboros - Vision Mamba MNIST Accelerator on Zynq-7020
 
@@ -224,3 +224,14 @@ At 2,200 parameters and 85% test accuracy, 1-2 misses out of 10 random images is
 ## License
 
 MIT
+
+---
+
+## Extension: machine fault monitor
+
+The accelerator is also used on a long one-dimensional sequence task: a MAX9814 microphone feeds the PL through the XADC,
+the ARM turns it into 16-band log-mel frames, and a 192-frame window is classified by the Mamba on the accelerator, next to a
+CNN and a rule-based detector on the laptop (same frames). See [`fault_monitor/`](fault_monitor/README.md) for the setup photo,
+results and how to run it.
+
+<p align="center"><a href="fault_monitor/README.md"><img src="fault_monitor/setup_photo.jpg" width="40%" alt="Fault monitor setup"/></a></p>

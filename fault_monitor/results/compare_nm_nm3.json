@@ -1,0 +1,480 @@
+{
+  "Rule-based": {
+    "rows": {
+      "machine": {
+        "n": 120,
+        "acc": 0.14166666666666666,
+        "machine_acc": 0.225,
+        "activated": 0.6333333333333333,
+        "kind": "machine"
+      },
+      "machine+speech@25": {
+        "n": 120,
+        "acc": 0.11666666666666667,
+        "machine_acc": 0.25,
+        "activated": 0.5416666666666666,
+        "kind": "machine"
+      },
+      "machine+speech@15": {
+        "n": 120,
+        "acc": 0.125,
+        "machine_acc": 0.24166666666666667,
+        "activated": 0.6083333333333333,
+        "kind": "machine"
+      },
+      "machine+speech@10": {
+        "n": 120,
+        "acc": 0.18333333333333332,
+        "machine_acc": 0.2916666666666667,
+        "activated": 0.6333333333333333,
+        "kind": "machine"
+      },
+      "machine+speech@5": {
+        "n": 120,
+        "acc": 0.08333333333333333,
+        "machine_acc": 0.15833333333333333,
+        "activated": 0.5333333333333333,
+        "kind": "machine"
+      },
+      "machine+speech@0": {
+        "n": 120,
+        "acc": 0.06666666666666667,
+        "machine_acc": 0.175,
+        "activated": 0.5083333333333333,
+        "kind": "machine"
+      },
+      "machine+human@10": {
+        "n": 120,
+        "acc": 0.125,
+        "machine_acc": 0.24166666666666667,
+        "activated": 0.6833333333333333,
+        "kind": "machine"
+      },
+      "machine+ambient@10": {
+        "n": 120,
+        "acc": 0.1,
+        "machine_acc": 0.2,
+        "activated": 0.5583333333333333,
+        "kind": "machine"
+      },
+      "speech": {
+        "n": 120,
+        "acc": 0.925,
+        "false_activation": 0.075,
+        "kind": "none"
+      },
+      "human": {
+        "n": 120,
+        "acc": 0.775,
+        "false_activation": 0.225,
+        "kind": "none"
+      },
+      "ambient": {
+        "n": 120,
+        "acc": 0.825,
+        "false_activation": 0.175,
+        "kind": "none"
+      },
+      "foreign": {
+        "n": 120,
+        "acc": 0.825,
+        "false_activation": 0.175,
+        "kind": "none"
+      },
+      "silence": {
+        "n": 120,
+        "acc": 1.0,
+        "false_activation": 0.0,
+        "kind": "none"
+      },
+      "speech+ambient": {
+        "n": 120,
+        "acc": 0.8583333333333333,
+        "false_activation": 0.14166666666666666,
+        "kind": "none"
+      },
+      "speech+human": {
+        "n": 120,
+        "acc": 0.7166666666666667,
+        "false_activation": 0.2833333333333333,
+        "kind": "none"
+      }
+    },
+    "summary": {
+      "acc_machine": 0.14166666666666666,
+      "acc_with_noise": 0.11428571428571428,
+      "acc_with_speech": 0.11499999999999999,
+      "false_activation": 0.15357142857142853,
+      "fault_recall": 0.08333333333333333,
+      "fault_false_alarm": 0.2833333333333333,
+      "machine_type_acc": 0.22291666666666668
+    },
+    "ms_per_window": 0.0333416666661732,
+    "info": {
+      "name": "Rule-based",
+      "runs_on": "laptop (numpy, no ML)",
+      "params": 0,
+      "state_bytes": 0,
+      "window_frames": 192
+    }
+  },
+  "SSM (Mamba)": {
+    "rows": {
+      "machine": {
+        "n": 120,
+        "acc": 0.7083333333333334,
+        "machine_acc": 0.825,
+        "activated": 0.9583333333333334,
+        "kind": "machine"
+      },
+      "machine+speech@25": {
+        "n": 120,
+        "acc": 0.725,
+        "machine_acc": 0.8583333333333333,
+        "activated": 1.0,
+        "kind": "machine"
+      },
+      "machine+speech@15": {
+        "n": 120,
+        "acc": 0.7583333333333333,
+        "machine_acc": 0.8166666666666667,
+        "activated": 0.975,
+        "kind": "machine"
+      },
+      "machine+speech@10": {
+        "n": 120,
+        "acc": 0.7,
+        "machine_acc": 0.8416666666666667,
+        "activated": 0.975,
+        "kind": "machine"
+      },
+      "machine+speech@5": {
+        "n": 120,
+        "acc": 0.625,
+        "machine_acc": 0.775,
+        "activated": 0.9833333333333333,
+        "kind": "machine"
+      },
+      "machine+speech@0": {
+        "n": 120,
+        "acc": 0.5083333333333333,
+        "machine_acc": 0.5416666666666666,
+        "activated": 0.75,
+        "kind": "machine"
+      },
+      "machine+human@10": {
+        "n": 120,
+        "acc": 0.7333333333333333,
+        "machine_acc": 0.8333333333333334,
+        "activated": 0.9916666666666667,
+        "kind": "machine"
+      },
+      "machine+ambient@10": {
+        "n": 120,
+        "acc": 0.625,
+        "machine_acc": 0.7916666666666666,
+        "activated": 0.9583333333333334,
+        "kind": "machine"
+      },
+      "speech": {
+        "n": 120,
+        "acc": 1.0,
+        "false_activation": 0.0,
+        "kind": "none"
+      },
+      "human": {
+        "n": 120,
+        "acc": 0.975,
+        "false_activation": 0.025,
+        "kind": "none"
+      },
+      "ambient": {
+        "n": 120,
+        "acc": 0.9583333333333334,
+        "false_activation": 0.041666666666666664,
+        "kind": "none"
+      },
+      "foreign": {
+        "n": 120,
+        "acc": 0.9083333333333333,
+        "false_activation": 0.09166666666666666,
+        "kind": "none"
+      },
+      "silence": {
+        "n": 120,
+        "acc": 1.0,
+        "false_activation": 0.0,
+        "kind": "none"
+      },
+      "speech+ambient": {
+        "n": 120,
+        "acc": 1.0,
+        "false_activation": 0.0,
+        "kind": "none"
+      },
+      "speech+human": {
+        "n": 120,
+        "acc": 1.0,
+        "false_activation": 0.0,
+        "kind": "none"
+      }
+    },
+    "summary": {
+      "acc_machine": 0.7083333333333334,
+      "acc_with_noise": 0.6678571428571428,
+      "acc_with_speech": 0.6633333333333333,
+      "false_activation": 0.02261904761904762,
+      "fault_recall": 0.7666666666666667,
+      "fault_false_alarm": 0.2,
+      "machine_type_acc": 0.7854166666666667
+    },
+    "ms_per_window": 5.968763166666678,
+    "info": {
+      "name": "SSM (Mamba, FPGA)",
+      "runs_on": "Styx FPGA (bit-exact simulator on the PC)",
+      "params": 13721,
+      "state_bytes": 1536,
+      "window_frames": 192,
+      "blob_bytes": 50356,
+      "crc": "daaaca82"
+    }
+  },
+  "CNN (matched)": {
+    "rows": {
+      "machine": {
+        "n": 120,
+        "acc": 0.7166666666666667,
+        "machine_acc": 0.8166666666666667,
+        "activated": 0.9916666666666667,
+        "kind": "machine"
+      },
+      "machine+speech@25": {
+        "n": 120,
+        "acc": 0.7,
+        "machine_acc": 0.875,
+        "activated": 1.0,
+        "kind": "machine"
+      },
+      "machine+speech@15": {
+        "n": 120,
+        "acc": 0.7083333333333334,
+        "machine_acc": 0.85,
+        "activated": 0.9916666666666667,
+        "kind": "machine"
+      },
+      "machine+speech@10": {
+        "n": 120,
+        "acc": 0.6833333333333333,
+        "machine_acc": 0.85,
+        "activated": 0.9833333333333333,
+        "kind": "machine"
+      },
+      "machine+speech@5": {
+        "n": 120,
+        "acc": 0.5583333333333333,
+        "machine_acc": 0.7416666666666667,
+        "activated": 0.9916666666666667,
+        "kind": "machine"
+      },
+      "machine+speech@0": {
+        "n": 120,
+        "acc": 0.5166666666666667,
+        "machine_acc": 0.65,
+        "activated": 0.8833333333333333,
+        "kind": "machine"
+      },
+      "machine+human@10": {
+        "n": 120,
+        "acc": 0.575,
+        "machine_acc": 0.7666666666666667,
+        "activated": 0.9916666666666667,
+        "kind": "machine"
+      },
+      "machine+ambient@10": {
+        "n": 120,
+        "acc": 0.6666666666666666,
+        "machine_acc": 0.8,
+        "activated": 0.9833333333333333,
+        "kind": "machine"
+      },
+      "speech": {
+        "n": 120,
+        "acc": 1.0,
+        "false_activation": 0.0,
+        "kind": "none"
+      },
+      "human": {
+        "n": 120,
+        "acc": 0.9833333333333333,
+        "false_activation": 0.016666666666666666,
+        "kind": "none"
+      },
+      "ambient": {
+        "n": 120,
+        "acc": 0.9083333333333333,
+        "false_activation": 0.09166666666666666,
+        "kind": "none"
+      },
+      "foreign": {
+        "n": 120,
+        "acc": 0.8583333333333333,
+        "false_activation": 0.14166666666666666,
+        "kind": "none"
+      },
+      "silence": {
+        "n": 120,
+        "acc": 1.0,
+        "false_activation": 0.0,
+        "kind": "none"
+      },
+      "speech+ambient": {
+        "n": 120,
+        "acc": 0.9916666666666667,
+        "false_activation": 0.008333333333333333,
+        "kind": "none"
+      },
+      "speech+human": {
+        "n": 120,
+        "acc": 0.9916666666666667,
+        "false_activation": 0.008333333333333333,
+        "kind": "none"
+      }
+    },
+    "summary": {
+      "acc_machine": 0.7166666666666667,
+      "acc_with_noise": 0.6297619047619049,
+      "acc_with_speech": 0.6333333333333334,
+      "false_activation": 0.038095238095238106,
+      "fault_recall": 0.7333333333333333,
+      "fault_false_alarm": 0.16666666666666666,
+      "machine_type_acc": 0.79375
+    },
+    "ms_per_window": 0.1240052222217653,
+    "info": {
+      "name": "CNN (matched)",
+      "runs_on": "laptop (PyTorch)",
+      "params": 13847,
+      "state_bytes": 0,
+      "window_frames": 192
+    }
+  },
+  "CNN (4x larger)": {
+    "rows": {
+      "machine": {
+        "n": 120,
+        "acc": 0.7666666666666667,
+        "machine_acc": 0.875,
+        "activated": 0.9833333333333333,
+        "kind": "machine"
+      },
+      "machine+speech@25": {
+        "n": 120,
+        "acc": 0.8,
+        "machine_acc": 0.9083333333333333,
+        "activated": 0.9916666666666667,
+        "kind": "machine"
+      },
+      "machine+speech@15": {
+        "n": 120,
+        "acc": 0.8333333333333334,
+        "machine_acc": 0.925,
+        "activated": 1.0,
+        "kind": "machine"
+      },
+      "machine+speech@10": {
+        "n": 120,
+        "acc": 0.75,
+        "machine_acc": 0.925,
+        "activated": 1.0,
+        "kind": "machine"
+      },
+      "machine+speech@5": {
+        "n": 120,
+        "acc": 0.6583333333333333,
+        "machine_acc": 0.8,
+        "activated": 0.9666666666666667,
+        "kind": "machine"
+      },
+      "machine+speech@0": {
+        "n": 120,
+        "acc": 0.625,
+        "machine_acc": 0.7166666666666667,
+        "activated": 0.8833333333333333,
+        "kind": "machine"
+      },
+      "machine+human@10": {
+        "n": 120,
+        "acc": 0.6666666666666666,
+        "machine_acc": 0.7583333333333333,
+        "activated": 1.0,
+        "kind": "machine"
+      },
+      "machine+ambient@10": {
+        "n": 120,
+        "acc": 0.725,
+        "machine_acc": 0.8416666666666667,
+        "activated": 0.9666666666666667,
+        "kind": "machine"
+      },
+      "speech": {
+        "n": 120,
+        "acc": 1.0,
+        "false_activation": 0.0,
+        "kind": "none"
+      },
+      "human": {
+        "n": 120,
+        "acc": 0.9833333333333333,
+        "false_activation": 0.016666666666666666,
+        "kind": "none"
+      },
+      "ambient": {
+        "n": 120,
+        "acc": 0.95,
+        "false_activation": 0.05,
+        "kind": "none"
+      },
+      "foreign": {
+        "n": 120,
+        "acc": 0.9416666666666667,
+        "false_activation": 0.058333333333333334,
+        "kind": "none"
+      },
+      "silence": {
+        "n": 120,
+        "acc": 1.0,
+        "false_activation": 0.0,
+        "kind": "none"
+      },
+      "speech+ambient": {
+        "n": 120,
+        "acc": 1.0,
+        "false_activation": 0.0,
+        "kind": "none"
+      },
+      "speech+human": {
+        "n": 120,
+        "acc": 1.0,
+        "false_activation": 0.0,
+        "kind": "none"
+      }
+    },
+    "summary": {
+      "acc_machine": 0.7666666666666667,
+      "acc_with_noise": 0.7226190476190475,
+      "acc_with_speech": 0.7333333333333333,
+      "false_activation": 0.017857142857142856,
+      "fault_recall": 0.7833333333333333,
+      "fault_false_alarm": 0.13333333333333333,
+      "machine_type_acc": 0.84375
+    },
+    "ms_per_window": 0.1697966666668233,
+    "info": {
+      "name": "CNN (4x larger)",
+      "runs_on": "laptop (PyTorch)",
+      "params": 65769,
+      "state_bytes": 0,
+      "window_frames": 192
+    }
+  }
+}

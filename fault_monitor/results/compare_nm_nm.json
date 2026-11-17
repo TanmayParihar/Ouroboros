@@ -1,0 +1,121 @@
+{
+  "Rule-based": {
+    "rows": {
+      "machine": {
+        "n": 120,
+        "acc": 0.14166666666666666,
+        "machine_acc": 0.225,
+        "activated": 0.6333333333333333,
+        "kind": "machine"
+      },
+      "machine+speech@25": {
+        "n": 120,
+        "acc": 0.11666666666666667,
+        "machine_acc": 0.25,
+        "activated": 0.5416666666666666,
+        "kind": "machine"
+      },
+      "machine+speech@15": {
+        "n": 120,
+        "acc": 0.125,
+        "machine_acc": 0.24166666666666667,
+        "activated": 0.6083333333333333,
+        "kind": "machine"
+      },
+      "machine+speech@10": {
+        "n": 120,
+        "acc": 0.18333333333333332,
+        "machine_acc": 0.2916666666666667,
+        "activated": 0.6333333333333333,
+        "kind": "machine"
+      },
+      "machine+speech@5": {
+        "n": 120,
+        "acc": 0.08333333333333333,
+        "machine_acc": 0.15833333333333333,
+        "activated": 0.5333333333333333,
+        "kind": "machine"
+      },
+      "machine+speech@0": {
+        "n": 120,
+        "acc": 0.06666666666666667,
+        "machine_acc": 0.175,
+        "activated": 0.5083333333333333,
+        "kind": "machine"
+      },
+      "machine+human@10": {
+        "n": 120,
+        "acc": 0.125,
+        "machine_acc": 0.24166666666666667,
+        "activated": 0.6833333333333333,
+        "kind": "machine"
+      },
+      "machine+ambient@10": {
+        "n": 120,
+        "acc": 0.1,
+        "machine_acc": 0.2,
+        "activated": 0.5583333333333333,
+        "kind": "machine"
+      },
+      "speech": {
+        "n": 120,
+        "acc": 0.925,
+        "false_activation": 0.075,
+        "kind": "none"
+      },
+      "human": {
+        "n": 120,
+        "acc": 0.775,
+        "false_activation": 0.225,
+        "kind": "none"
+      },
+      "ambient": {
+        "n": 120,
+        "acc": 0.825,
+        "false_activation": 0.175,
+        "kind": "none"
+      },
+      "foreign": {
+        "n": 120,
+        "acc": 0.825,
+        "false_activation": 0.175,
+        "kind": "none"
+      },
+      "silence": {
+        "n": 120,
+        "acc": 1.0,
+        "false_activation": 0.0,
+        "kind": "none"
+      },
+      "speech+ambient": {
+        "n": 120,
+        "acc": 0.8583333333333333,
+        "false_activation": 0.14166666666666666,
+        "kind": "none"
+      },
+      "speech+human": {
+        "n": 120,
+        "acc": 0.7166666666666667,
+        "false_activation": 0.2833333333333333,
+        "kind": "none"
+      }
+    },
+    "summary": {
+      "acc_machine": 0.14166666666666666,
+      "acc_with_noise": 0.11428571428571428,
+      "acc_with_speech": 0.11499999999999999,
+      "false_activation": 0.15357142857142853,
+      "fault_recall": 0.08333333333333333,
+      "fault_false_alarm": 0.2833333333333333,
+      "machine_type_acc": 0.22291666666666668
+    },
+    "ms_per_window": 0.03409944444380623,
+    "info": {
+      "name": "Rule-based",
+      "runs_on": "laptop (numpy, no ML)",
+      "params": 0,
+      "state_bytes": 0,
+      "window_frames": 192
+    }
+  }
+}

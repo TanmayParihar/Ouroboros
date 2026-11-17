@@ -1,0 +1,47 @@
+{
+  "cfg": {
+    "name": "nm_ssm",
+    "d_model": 64,
+    "n_layers": 2,
+    "pool": "mean",
+    "epochs_float": 20,
+    "epochs_hwaware": 10,
+    "epochs_qat": 6,
+    "lr_float": 0.003,
+    "lr_hwaware": 0.001,
+    "lr_qat": 0.0003,
+    "batch_float": 128,
+    "batch_qat": 256,
+    "max_gap": 0.02,
+    "min_sim_acc": 0.5
+  },
+  "params": 9705,
+  "mean": 0.5000075101852417,
+  "std": 0.06387912482023239,
+  "stages": {
+    "float": {
+      "val_acc": 0.7756666666666666,
+      "seconds": 864.4042174816132
+    },
+    "hwaware": {
+      "val_acc": 0.782,
+      "seconds": 514.1624505519867
+    },
+    "qat": {
+      "val_acc": 0.791,
+      "seconds": 1130.1171519756317
+    }
+  },
+  "export": {
+    "ok": true,
+    "float_acc": 0.7756666666666666,
+    "float_export_acc": 0.7673333333333333,
+    "sim_acc": 0.796,
+    "gap": -0.020333333333333425,
+    "path": "G:\\Ouroboros2\\ouroboros_v2\\ouroboros_6g\\fault_monitor\\models\\nm_ssm.ouro",
+    "crc": "d11992c8",
+    "blob_bytes": 35828
+  },
+  "val_float_exported": 0.7673333333333333,
+  "val_hw_sim": 0.796
+}
